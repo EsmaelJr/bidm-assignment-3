@@ -7,8 +7,8 @@ step, no CDN - open `index.html` and it runs.
 
 **Submission details** (fill these in before submitting)
 
-- Student name: `<add your full name>`
-- Student ID: `<add your ID>`
+- Student name: TODO - full name as registered
+- Student ID: TODO - student ID number
 - Course: BIDM - Section 6
 
 ![Dashboard](screenshot.png)
@@ -130,3 +130,54 @@ lift(X => Y)       = support(X u Y) / (support(X) x support(Y))
 
 A rule is co-occurrence, not causality, and `X => Y` can have a completely
 different confidence from `Y => X`. Lift above 1 means positive correlation,
+1 means independent, below 1 means negative.
+
+## Validation
+
+Run the Python pipeline with no arguments:
+
+```bash
+python association_mining_section6.py
+```
+
+It mines the restaurant orders from `orders.csv` (Apriori and FP-Growth,
+both reporting 123 frequent itemsets at `min_sup = 4%`, identical itemsets and
+supports), prints the average basket and ticket, then reproduces the two Section 6
+worked examples:
+
+- bookstore dataset, `min_sup = 3`: 5 frequent 1-itemsets with counts
+  `Book1 4, Book2 7, Book3 8, Book4 6, Book5 3`, 5 frequent pairs, 2 frequent
+  triples - identical for Apriori and FP-Growth.
+- FP-Growth example, `min_sup = 3`: F-List `K(5), E(4), M(3), O(3), Y(3)`.
+
+The dashboard runs the same cross-check on every dataset: switch the algorithm
+and the frequent-itemset count stays the same, with both run times printed under
+the formula card.
+
+With your own data:
+
+```bash
+python association_mining_section6.py orders.csv --min-sup 0.04 --min-conf 0.4 --chart
+```
+
+The CSV is one transaction per row, `id,item1,item2,...`.
+
+## Run it locally
+
+Open `index.html` directly in a browser, or serve the folder:
+
+```bash
+python -m http.server 8000
+# then http://localhost:8000
+```
+
+## Publish on GitHub Pages
+
+1. Create a public repository and upload the contents of this folder to the
+   repository root (`index.html` must be at the top level).
+2. Repository **Settings -> Pages -> Source: Deploy from a branch**,
+   branch `main`, folder `/ (root)`, then **Save**.
+3. After the first build the site is served at
+   `https://YOUR-USERNAME.github.io/YOUR-REPO/`.
+
+`.nojekyll` is included so Pages serves the files as they are.
