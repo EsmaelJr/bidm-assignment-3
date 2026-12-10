@@ -1,0 +1,501 @@
+order_id,item1,item2,item3,item4,item5,item6,item7,item8,item9,item10
+ORD0001,Fries,Lemonade,Zinger Burger
+ORD0002,8 Piece Bucket,Garlic Bread,Lemonade,Rice
+ORD0003,Cola,Quarter Chicken,Rice,Salad,Water
+ORD0004,Cola,Fries,Hot Sauce,Spicy Sandwich
+ORD0005,Cola,Half Chicken,Rice,Salad,Water
+ORD0006,Brownie,Chicken Burger,Fries,Hot Sauce
+ORD0007,BBQ Sauce,Cola,Fries,Spicy Sandwich,Tenders (5)
+ORD0008,Cola,Fries,Tenders (5)
+ORD0009,Cola,Fries,Hot Sauce,Spicy Sandwich,Tenders (5)
+ORD0010,Brownie,Cola
+ORD0011,12 Piece Bucket,Cola,Fries,Rice
+ORD0012,BBQ Sauce,Cola,Fries,Ranch,Tenders (5)
+ORD0013,12 Piece Bucket,Cola,Garlic Bread,Rice
+ORD0014,Quarter Chicken,Water
+ORD0015,8 Piece Bucket,BBQ Sauce,Brownie,Garlic Bread,Lemonade,Rice,Water
+ORD0016,Brownie,Cola
+ORD0017,Cola,Fries,Tenders (5)
+ORD0018,Coleslaw,Water
+ORD0019,12 Wings,Fries,Ranch,Water
+ORD0020,BBQ Sauce,Cola,Fries,Spicy Sandwich
+ORD0021,BBQ Sauce,Cola,Family Bucket,Fries,Hot Sauce,Mac and Cheese,Rice
+ORD0022,12 Piece Bucket,Cola,Coleslaw,Fries,Garlic Bread,Hot Sauce,Salad
+ORD0023,Brownie,Chicken Sandwich,Cola,Fries
+ORD0024,Half Chicken,Rice
+ORD0025,Cola,Coleslaw,Family Bucket,Fries,Hot Sauce,Rice
+ORD0026,Chicken Sandwich,Cola,Fries
+ORD0027,BBQ Sauce,Cola,Fries,Spicy Sandwich
+ORD0028,12 Piece Bucket,BBQ Sauce,Cola,Coleslaw
+ORD0029,Cola,Fries,Spicy Sandwich
+ORD0030,Ranch,Tenders (5)
+ORD0031,12 Wings,Cola,Fries,Hot Sauce,Ranch,Water
+ORD0032,Cola,Garlic Bread,Quarter Chicken
+ORD0033,BBQ Sauce,Chicken Burger,Cola
+ORD0034,BBQ Sauce,Cola,Coleslaw,Family Bucket,Garlic Bread,Mac and Cheese
+ORD0035,Cola,Fries,Zinger Burger
+ORD0036,Coleslaw,Mac and Cheese,Water
+ORD0037,Coleslaw,Salad,Water
+ORD0038,Chicken Burger,Cola,Fries,Hot Sauce,Tenders (5)
+ORD0039,Cola,Fries,Water
+ORD0040,6 Wings,Ranch
+ORD0041,6 Wings,Cola,Ranch
+ORD0042,Garlic Bread,Mac and Cheese
+ORD0043,Cola,Spicy Sandwich
+ORD0044,Cola,Coleslaw,Family Bucket,Fries,Garlic Bread,Hot Sauce,Lemonade,Ranch
+ORD0045,BBQ Sauce,Brownie,Cola,Fries,Spicy Sandwich,Water
+ORD0046,8 Piece Bucket,Cola,Coleslaw,Hot Sauce
+ORD0047,6 Wings,Ranch
+ORD0048,12 Piece Bucket,BBQ Sauce,Cola,Coleslaw,Mac and Cheese,Ranch,Rice
+ORD0049,Cola,Quarter Chicken
+ORD0050,Cola,Quarter Chicken,Rice
+ORD0051,Cola,Fries,Tenders (5)
+ORD0052,12 Piece Bucket,Cola,Fries,Rice
+ORD0053,Brownie,Chicken Burger,Cola,Fries,Hot Sauce
+ORD0054,Cola,Coleslaw,Rice,Water
+ORD0055,Brownie,Water
+ORD0056,Cola,Family Bucket,Fries,Garlic Bread,Hot Sauce,Lemonade,Ranch
+ORD0057,BBQ Sauce,Brownie,Cola,Coleslaw,Family Bucket,Garlic Bread,Ranch
+ORD0058,Chicken Sandwich,Cola,Fries
+ORD0059,Brownie,Lemonade
+ORD0060,BBQ Sauce,Chicken Sandwich,Fries
+ORD0061,Cola,Fries,Hot Sauce,Spicy Sandwich,Water
+ORD0062,Chicken Burger,Cola,Fries
+ORD0063,Ranch,Tenders (5)
+ORD0064,12 Piece Bucket,BBQ Sauce,Coleslaw,Fries,Lemonade
+ORD0065,Cola,Salad,Zinger Burger
+ORD0066,Fries,Ranch,Tenders (5)
+ORD0067,BBQ Sauce,Chicken Sandwich,Cola,Fries
+ORD0068,12 Wings,Lemonade,Ranch
+ORD0069,6 Wings,Coleslaw,Lemonade
+ORD0070,BBQ Sauce,Fries,Lemonade,Tenders (5),Zinger Burger
+ORD0071,12 Piece Bucket,BBQ Sauce,Cola,Coleslaw,Fries,Hot Sauce,Lemonade,Rice
+ORD0072,12 Piece Bucket,Cola,Coleslaw,Rice,Water
+ORD0073,Half Chicken,Rice
+ORD0074,Cola,Fries,Salad,Spicy Sandwich,Water
+ORD0075,BBQ Sauce,Brownie,Cola,Fries,Tenders (5),Zinger Burger
+ORD0076,12 Wings,Cola,Hot Sauce,Ranch
+ORD0077,Fries,Hot Sauce,Spicy Sandwich
+ORD0078,BBQ Sauce,Cola,Ranch,Tenders (5)
+ORD0079,BBQ Sauce,Cola,Family Bucket,Garlic Bread,Mac and Cheese,Rice
+ORD0080,12 Wings,Hot Sauce,Ranch
+ORD0081,Garlic Bread,Mac and Cheese,Water
+ORD0082,BBQ Sauce,Tenders (5),Zinger Burger
+ORD0083,Cola,Fries,Ranch,Tenders (5)
+ORD0084,12 Piece Bucket,BBQ Sauce,Brownie,Cola,Coleslaw,Fries,Hot Sauce,Lemonade,Mac and Cheese
+ORD0085,Garlic Bread,Quarter Chicken,Rice,Water
+ORD0086,6 Wings,Fries,Ranch
+ORD0087,BBQ Sauce,Chicken Burger,Cola,Fries
+ORD0088,Chicken Burger,Cola
+ORD0089,BBQ Sauce,Cola,Zinger Burger
+ORD0090,Chicken Sandwich,Fries,Hot Sauce,Salad
+ORD0091,Cola,Half Chicken,Rice,Salad,Water
+ORD0092,6 Wings,Ranch
+ORD0093,12 Wings,Cola,Coleslaw,Ranch
+ORD0094,Cola,Spicy Sandwich
+ORD0095,Half Chicken,Water
+ORD0096,BBQ Sauce,Brownie,Chicken Burger,Fries
+ORD0097,8 Piece Bucket,BBQ Sauce,Cola,Fries
+ORD0098,12 Piece Bucket,BBQ Sauce,Cola,Coleslaw,Garlic Bread,Ranch
+ORD0099,12 Piece Bucket,Cola,Garlic Bread,Mac and Cheese
+ORD0100,Cola,Coleslaw,Family Bucket,Fries,Mac and Cheese,Ranch
+ORD0101,Cola,Fries,Ranch,Tenders (5)
+ORD0102,Quarter Chicken,Salad
+ORD0103,Brownie,Lemonade
+ORD0104,6 Wings,Cola,Fries,Ranch
+ORD0105,Cola,Fries,Hot Sauce,Tenders (5),Zinger Burger
+ORD0106,BBQ Sauce,Cola,Coleslaw,Family Bucket,Fries,Hot Sauce
+ORD0107,Half Chicken,Water
+ORD0108,Brownie,Cola
+ORD0109,6 Wings,Cola,Ranch
+ORD0110,Chicken Sandwich,Cola,Fries
+ORD0111,8 Piece Bucket,Coleslaw,Fries,Lemonade
+ORD0112,Cola,Fries,Zinger Burger
+ORD0113,8 Piece Bucket,Coleslaw,Lemonade,Mac and Cheese
+ORD0114,8 Piece Bucket,BBQ Sauce,Coleslaw,Lemonade,Mac and Cheese
+ORD0115,BBQ Sauce,Brownie,Cola,Coleslaw,Family Bucket,Garlic Bread,Ranch,Rice
+ORD0116,12 Piece Bucket,BBQ Sauce,Brownie,Cola,Garlic Bread,Hot Sauce,Rice
+ORD0117,BBQ Sauce,Cola,Tenders (5)
+ORD0118,Half Chicken,Water
+ORD0119,Cola,Quarter Chicken
+ORD0120,BBQ Sauce,Chicken Sandwich,Cola,Fries
+ORD0121,Cola,Coleslaw,Family Bucket,Fries,Garlic Bread,Lemonade,Ranch
+ORD0122,8 Piece Bucket,Garlic Bread,Lemonade,Mac and Cheese
+ORD0123,6 Wings,Coleslaw,Lemonade,Ranch
+ORD0124,BBQ Sauce,Chicken Burger,Cola,Fries,Tenders (5)
+ORD0125,Chicken Burger,Cola,Fries
+ORD0126,Coleslaw,Water
+ORD0127,Cola,Coleslaw,Family Bucket,Fries,Hot Sauce,Lemonade,Ranch,Rice
+ORD0128,12 Wings,Cola,Fries,Ranch
+ORD0129,Chicken Burger,Cola,Fries
+ORD0130,Coleslaw,Mac and Cheese,Water
+ORD0131,BBQ Sauce,Brownie,Cola,Family Bucket,Fries,Mac and Cheese,Ranch,Rice
+ORD0132,8 Piece Bucket,Cola,Fries,Rice
+ORD0133,12 Wings,Fries,Lemonade,Ranch
+ORD0134,Chicken Sandwich,Cola,Fries
+ORD0135,Fries,Ranch,Tenders (5)
+ORD0136,Quarter Chicken,Rice
+ORD0137,8 Piece Bucket,BBQ Sauce,Cola,Coleslaw,Garlic Bread
+ORD0138,Chicken Burger,Cola,Hot Sauce
+ORD0139,12 Piece Bucket,Fries,Lemonade,Mac and Cheese
+ORD0140,BBQ Sauce,Cola,Fries,Spicy Sandwich,Tenders (5)
+ORD0141,Brownie,Cola
+ORD0142,8 Piece Bucket,Brownie,Garlic Bread,Lemonade
+ORD0143,Quarter Chicken,Rice
+ORD0144,6 Wings,Cola,Hot Sauce,Ranch
+ORD0145,Coleslaw,Fries,Water
+ORD0146,Fries,Tenders (5)
+ORD0147,Quarter Chicken,Rice,Water
+ORD0148,Cola,Fries,Spicy Sandwich
+ORD0149,12 Piece Bucket,BBQ Sauce,Cola,Rice
+ORD0150,Chicken Sandwich,Fries,Water
+ORD0151,Cola,Ranch,Tenders (5),Water
+ORD0152,Brownie,Lemonade
+ORD0153,BBQ Sauce,Fries,Zinger Burger
+ORD0154,8 Piece Bucket,BBQ Sauce,Cola,Garlic Bread,Rice
+ORD0155,BBQ Sauce,Cola,Fries,Zinger Burger
+ORD0156,Chicken Sandwich,Cola,Fries,Hot Sauce,Water
+ORD0157,Ranch,Tenders (5)
+ORD0158,Chicken Sandwich,Lemonade,Tenders (5),Water
+ORD0159,BBQ Sauce,Chicken Burger,Cola,Fries
+ORD0160,BBQ Sauce,Brownie,Chicken Burger
+ORD0161,12 Piece Bucket,Brownie,Cola,Coleslaw,Fries,Garlic Bread,Hot Sauce,Lemonade,Ranch,Salad
+ORD0162,Chicken Burger,Cola,Fries
+ORD0163,Cola,Fries,Spicy Sandwich
+ORD0164,Half Chicken,Water
+ORD0165,Brownie,Chicken Sandwich,Cola,Fries,Hot Sauce
+ORD0166,12 Piece Bucket,Fries,Lemonade,Rice
+ORD0167,Half Chicken,Rice
+ORD0168,6 Wings,Cola,Ranch
+ORD0169,Cola,Fries,Ranch,Tenders (5)
+ORD0170,Cola,Spicy Sandwich
+ORD0171,12 Piece Bucket,Cola,Fries,Hot Sauce,Mac and Cheese
+ORD0172,Chicken Burger,Fries,Lemonade,Tenders (5)
+ORD0173,Cola,Fries,Ranch,Tenders (5)
+ORD0174,6 Wings,Hot Sauce,Ranch
+ORD0175,12 Wings,Coleslaw,Hot Sauce,Lemonade
+ORD0176,BBQ Sauce,Cola,Ranch,Tenders (5)
+ORD0177,Chicken Burger,Cola,Fries
+ORD0178,12 Piece Bucket,BBQ Sauce,Cola,Coleslaw,Mac and Cheese
+ORD0179,Garlic Bread,Half Chicken,Rice,Water
+ORD0180,12 Wings,Cola,Lemonade,Ranch,Water
+ORD0181,BBQ Sauce,Cola,Fries,Ranch,Tenders (5)
+ORD0182,Brownie,Lemonade
+ORD0183,Cola,Fries,Zinger Burger
+ORD0184,12 Piece Bucket,Garlic Bread,Lemonade
+ORD0185,BBQ Sauce,Brownie,Cola,Coleslaw,Family Bucket,Fries,Hot Sauce,Rice
+ORD0186,Brownie,Cola
+ORD0187,Cola,Fries,Tenders (5)
+ORD0188,Chicken Sandwich,Cola,Water
+ORD0189,12 Piece Bucket,Cola,Mac and Cheese,Rice
+ORD0190,12 Piece Bucket,Brownie,Cola,Coleslaw,Fries,Lemonade,Mac and Cheese,Ranch
+ORD0191,12 Piece Bucket,BBQ Sauce,Cola,Coleslaw,Water
+ORD0192,Fries,Salad,Tenders (5),Zinger Burger
+ORD0193,12 Wings,Lemonade,Ranch
+ORD0194,12 Wings,Fries
+ORD0195,12 Piece Bucket,Cola,Fries,Garlic Bread,Hot Sauce,Ranch,Rice
+ORD0196,8 Piece Bucket,BBQ Sauce,Cola,Fries,Garlic Bread
+ORD0197,12 Piece Bucket,Cola,Mac and Cheese,Rice
+ORD0198,Cola,Quarter Chicken,Water
+ORD0199,Garlic Bread,Quarter Chicken
+ORD0200,Half Chicken,Rice
+ORD0201,12 Piece Bucket,Cola,Coleslaw,Fries
+ORD0202,12 Piece Bucket,Cola,Rice
+ORD0203,Cola,Coleslaw,Family Bucket,Fries,Mac and Cheese,Ranch
+ORD0204,Cola,Coleslaw,Family Bucket,Hot Sauce,Lemonade,Mac and Cheese,Rice
+ORD0205,Cola,Coleslaw,Rice,Salad
+ORD0206,12 Wings,Cola,Fries,Ranch,Water
+ORD0207,Cola,Coleslaw,Family Bucket,Hot Sauce,Lemonade,Mac and Cheese,Ranch,Rice
+ORD0208,Chicken Sandwich,Cola
+ORD0209,Chicken Sandwich,Cola,Fries
+ORD0210,12 Piece Bucket,BBQ Sauce,Brownie,Cola,Garlic Bread,Lemonade,Mac and Cheese,Ranch,Rice
+ORD0211,12 Wings,Cola,Coleslaw,Lemonade,Ranch
+ORD0212,BBQ Sauce,Cola,Fries,Spicy Sandwich
+ORD0213,8 Piece Bucket,BBQ Sauce,Coleslaw,Garlic Bread,Lemonade
+ORD0214,Brownie,Lemonade
+ORD0215,Cola,Fries,Spicy Sandwich,Tenders (5)
+ORD0216,8 Piece Bucket,BBQ Sauce,Brownie,Coleslaw,Lemonade,Mac and Cheese
+ORD0217,12 Wings,Ranch
+ORD0218,Chicken Sandwich,Cola,Fries
+ORD0219,6 Wings,Cola,Hot Sauce,Lemonade,Ranch
+ORD0220,Chicken Sandwich,Cola,Hot Sauce
+ORD0221,8 Piece Bucket,Cola,Fries,Rice
+ORD0222,12 Piece Bucket,BBQ Sauce,Cola,Fries,Mac and Cheese,Ranch
+ORD0223,8 Piece Bucket,BBQ Sauce,Cola,Garlic Bread,Mac and Cheese
+ORD0224,Cola,Mac and Cheese,Rice
+ORD0225,Cola,Fries,Hot Sauce,Salad,Tenders (5),Zinger Burger
+ORD0226,Cola,Fries,Tenders (5),Zinger Burger
+ORD0227,BBQ Sauce,Chicken Sandwich,Cola,Fries
+ORD0228,Brownie,Chicken Sandwich,Cola,Fries
+ORD0229,Cola,Fries,Hot Sauce,Tenders (5),Zinger Burger
+ORD0230,BBQ Sauce,Cola,Fries,Spicy Sandwich,Tenders (5)
+ORD0231,6 Wings,Lemonade,Ranch
+ORD0232,6 Wings,Cola,Fries,Ranch
+ORD0233,Chicken Sandwich,Fries
+ORD0234,6 Wings,Cola,Coleslaw
+ORD0235,Chicken Sandwich,Lemonade
+ORD0236,Cola,Fries,Hot Sauce,Spicy Sandwich
+ORD0237,BBQ Sauce,Cola,Fries,Zinger Burger
+ORD0238,Cola,Fries,Ranch,Tenders (5)
+ORD0239,Fries,Tenders (5)
+ORD0240,Cola,Fries,Zinger Burger
+ORD0241,BBQ Sauce,Brownie,Cola,Fries,Spicy Sandwich
+ORD0242,12 Piece Bucket,Cola,Coleslaw
+ORD0243,12 Wings,Ranch,Water
+ORD0244,BBQ Sauce,Cola,Fries,Salad,Spicy Sandwich,Water
+ORD0245,Quarter Chicken,Salad
+ORD0246,Cola,Fries,Salad,Spicy Sandwich
+ORD0247,Cola,Fries,Hot Sauce,Spicy Sandwich
+ORD0248,8 Piece Bucket,BBQ Sauce,Cola,Fries,Mac and Cheese
+ORD0249,Cola,Fries,Hot Sauce,Spicy Sandwich
+ORD0250,Brownie,Water
+ORD0251,Cola,Fries,Zinger Burger
+ORD0252,Cola,Fries,Hot Sauce,Tenders (5),Zinger Burger
+ORD0253,Cola,Coleslaw,Garlic Bread
+ORD0254,12 Wings,Cola,Coleslaw,Hot Sauce
+ORD0255,Brownie,Cola
+ORD0256,Cola,Fries,Spicy Sandwich,Water
+ORD0257,BBQ Sauce,Cola,Coleslaw,Family Bucket,Garlic Bread,Lemonade,Rice
+ORD0258,Chicken Burger,Cola,Fries
+ORD0259,BBQ Sauce,Cola,Fries,Spicy Sandwich,Water
+ORD0260,Chicken Sandwich,Cola,Fries,Water
+ORD0261,Cola,Fries,Tenders (5)
+ORD0262,Chicken Sandwich,Cola,Hot Sauce
+ORD0263,6 Wings,Coleslaw,Lemonade,Ranch
+ORD0264,8 Piece Bucket,Cola,Garlic Bread
+ORD0265,12 Piece Bucket,BBQ Sauce,Cola,Coleslaw
+ORD0266,Mac and Cheese,Rice,Salad
+ORD0267,Quarter Chicken,Water
+ORD0268,Cola,Fries,Salad,Tenders (5),Zinger Burger
+ORD0269,Cola,Ranch,Tenders (5)
+ORD0270,Fries,Hot Sauce,Salad,Zinger Burger
+ORD0271,Brownie,Chicken Sandwich,Cola,Fries,Hot Sauce
+ORD0272,6 Wings,Cola,Fries,Hot Sauce,Lemonade,Ranch
+ORD0273,BBQ Sauce,Fries,Lemonade,Zinger Burger
+ORD0274,Cola,Fries,Spicy Sandwich
+ORD0275,Chicken Burger,Cola,Fries
+ORD0276,BBQ Sauce,Cola,Fries,Water,Zinger Burger
+ORD0277,BBQ Sauce,Cola,Fries,Salad,Tenders (5),Zinger Burger
+ORD0278,Chicken Sandwich,Fries,Hot Sauce
+ORD0279,Fries,Half Chicken
+ORD0280,Coleslaw,Mac and Cheese,Salad
+ORD0281,Half Chicken,Salad
+ORD0282,Cola,Hot Sauce,Tenders (5),Zinger Burger
+ORD0283,12 Piece Bucket,Brownie,Coleslaw,Lemonade,Rice
+ORD0284,Tenders (5),Water
+ORD0285,12 Piece Bucket,BBQ Sauce,Cola,Fries
+ORD0286,BBQ Sauce,Cola,Coleslaw,Family Bucket,Garlic Bread,Hot Sauce,Lemonade,Mac and Cheese
+ORD0287,Mac and Cheese,Rice
+ORD0288,Cola,Fries,Tenders (5),Zinger Burger
+ORD0289,Cola,Coleslaw,Garlic Bread,Salad,Water
+ORD0290,Fries,Tenders (5),Zinger Burger
+ORD0291,12 Wings,Cola,Fries,Hot Sauce,Lemonade,Ranch
+ORD0292,12 Piece Bucket,Cola,Mac and Cheese,Rice
+ORD0293,Brownie,Hot Sauce,Lemonade,Zinger Burger
+ORD0294,Half Chicken,Water
+ORD0295,Cola,Half Chicken,Rice,Water
+ORD0296,Cola,Family Bucket,Garlic Bread,Hot Sauce,Mac and Cheese,Ranch,Rice
+ORD0297,BBQ Sauce,Chicken Sandwich,Fries,Salad,Water
+ORD0298,8 Piece Bucket,BBQ Sauce,Cola,Coleslaw,Garlic Bread
+ORD0299,Chicken Sandwich,Cola,Fries
+ORD0300,Cola,Half Chicken,Salad,Water
+ORD0301,12 Wings,Ranch
+ORD0302,Cola,Fries,Tenders (5)
+ORD0303,12 Piece Bucket,BBQ Sauce,Cola,Coleslaw,Garlic Bread
+ORD0304,BBQ Sauce,Chicken Burger,Cola,Fries
+ORD0305,Chicken Sandwich,Cola,Fries
+ORD0306,12 Wings,Fries,Hot Sauce
+ORD0307,Chicken Sandwich,Cola,Tenders (5)
+ORD0308,Half Chicken,Salad
+ORD0309,Cola,Fries,Zinger Burger
+ORD0310,Cola,Coleslaw,Family Bucket,Fries,Mac and Cheese,Ranch
+ORD0311,12 Piece Bucket,Cola,Mac and Cheese,Rice,Water
+ORD0312,Cola,Mac and Cheese,Rice,Water
+ORD0313,12 Piece Bucket,Cola,Coleslaw,Garlic Bread
+ORD0314,BBQ Sauce,Chicken Burger,Fries,Tenders (5)
+ORD0315,BBQ Sauce,Tenders (5)
+ORD0316,12 Wings,Fries,Hot Sauce,Lemonade,Ranch
+ORD0317,BBQ Sauce,Brownie,Cola,Fries,Spicy Sandwich,Water
+ORD0318,Fries,Mac and Cheese,Water
+ORD0319,8 Piece Bucket,Cola,Fries
+ORD0320,Half Chicken,Water
+ORD0321,Cola,Fries,Hot Sauce,Spicy Sandwich
+ORD0322,Fries,Half Chicken
+ORD0323,Brownie,Cola
+ORD0324,Cola,Family Bucket,Garlic Bread,Hot Sauce,Lemonade,Mac and Cheese,Ranch,Rice,Salad
+ORD0325,Brownie,Cola
+ORD0326,Fries,Half Chicken
+ORD0327,Fries,Ranch,Tenders (5)
+ORD0328,6 Wings,Water
+ORD0329,Ranch,Tenders (5)
+ORD0330,Quarter Chicken,Salad,Water
+ORD0331,12 Piece Bucket,Cola,Coleslaw
+ORD0332,12 Wings,Coleslaw,Fries,Hot Sauce,Ranch
+ORD0333,Half Chicken,Rice,Water
+ORD0334,Brownie,Chicken Sandwich,Cola,Fries
+ORD0335,Chicken Sandwich,Cola,Water
+ORD0336,BBQ Sauce,Cola,Fries,Zinger Burger
+ORD0337,6 Wings,Cola,Ranch
+ORD0338,BBQ Sauce,Cola,Coleslaw,Family Bucket,Garlic Bread,Hot Sauce
+ORD0339,Cola,Coleslaw,Family Bucket,Mac and Cheese,Ranch,Salad
+ORD0340,12 Piece Bucket,Brownie,Cola,Fries,Garlic Bread,Hot Sauce,Lemonade,Rice
+ORD0341,8 Piece Bucket,BBQ Sauce,Cola,Garlic Bread,Rice
+ORD0342,Cola,Family Bucket,Fries,Hot Sauce,Mac and Cheese,Ranch
+ORD0343,Chicken Burger,Cola
+ORD0344,Cola,Coleslaw,Family Bucket,Garlic Bread,Hot Sauce,Mac and Cheese,Ranch
+ORD0345,12 Wings,Hot Sauce
+ORD0346,8 Piece Bucket,Cola,Hot Sauce,Mac and Cheese,Rice
+ORD0347,Cola,Quarter Chicken,Rice
+ORD0348,12 Piece Bucket,Cola,Fries,Rice
+ORD0349,BBQ Sauce,Chicken Sandwich,Cola,Fries,Tenders (5)
+ORD0350,12 Piece Bucket,Lemonade,Mac and Cheese
+ORD0351,8 Piece Bucket,BBQ Sauce,Lemonade,Rice
+ORD0352,Brownie,Cola,Fries,Salad,Spicy Sandwich,Tenders (5)
+ORD0353,Cola,Half Chicken
+ORD0354,BBQ Sauce,Cola,Coleslaw,Family Bucket,Fries,Lemonade,Ranch
+ORD0355,BBQ Sauce,Chicken Sandwich,Cola,Fries
+ORD0356,Brownie,Lemonade
+ORD0357,BBQ Sauce,Chicken Burger,Cola,Fries
+ORD0358,8 Piece Bucket,Brownie,Hot Sauce,Lemonade,Mac and Cheese,Rice
+ORD0359,BBQ Sauce,Brownie,Chicken Burger,Fries
+ORD0360,Cola,Fries,Hot Sauce,Spicy Sandwich
+ORD0361,Cola,Garlic Bread,Quarter Chicken,Salad,Water
+ORD0362,Cola,Coleslaw,Family Bucket,Garlic Bread,Hot Sauce,Rice
+ORD0363,8 Piece Bucket,Cola,Rice
+ORD0364,Cola,Fries
+ORD0365,Cola,Fries,Hot Sauce,Zinger Burger
+ORD0366,Rice,Water
+ORD0367,Chicken Burger,Cola,Fries,Hot Sauce
+ORD0368,Cola,Quarter Chicken,Salad,Water
+ORD0369,Cola,Fries,Hot Sauce,Tenders (5),Zinger Burger
+ORD0370,Fries,Tenders (5)
+ORD0371,BBQ Sauce,Cola,Fries,Zinger Burger
+ORD0372,Half Chicken,Salad
+ORD0373,12 Piece Bucket,BBQ Sauce,Fries,Garlic Bread,Lemonade
+ORD0374,Chicken Sandwich,Cola,Hot Sauce
+ORD0375,Brownie,Fries,Hot Sauce,Spicy Sandwich
+ORD0376,12 Piece Bucket,Cola,Garlic Bread,Hot Sauce,Mac and Cheese
+ORD0377,8 Piece Bucket,BBQ Sauce,Lemonade,Mac and Cheese
+ORD0378,12 Wings,Water
+ORD0379,6 Wings,Ranch
+ORD0380,Fries,Tenders (5)
+ORD0381,Cola,Fries,Ranch,Tenders (5)
+ORD0382,6 Wings,Hot Sauce,Lemonade,Ranch,Water
+ORD0383,8 Piece Bucket,Brownie,Cola,Coleslaw,Hot Sauce,Mac and Cheese
+ORD0384,Cola,Fries,Hot Sauce,Spicy Sandwich
+ORD0385,Brownie,Cola
+ORD0386,Cola,Tenders (5)
+ORD0387,BBQ Sauce,Chicken Sandwich,Cola,Tenders (5)
+ORD0388,Fries,Zinger Burger
+ORD0389,12 Piece Bucket,Fries,Hot Sauce,Lemonade,Mac and Cheese
+ORD0390,Chicken Sandwich,Cola,Fries,Hot Sauce,Tenders (5)
+ORD0391,12 Piece Bucket,BBQ Sauce,Cola,Garlic Bread
+ORD0392,BBQ Sauce,Brownie,Chicken Sandwich,Cola,Fries,Tenders (5)
+ORD0393,12 Piece Bucket,BBQ Sauce,Cola,Fries,Garlic Bread,Lemonade,Mac and Cheese
+ORD0394,12 Piece Bucket,Cola,Fries,Garlic Bread,Hot Sauce
+ORD0395,BBQ Sauce,Chicken Sandwich,Fries,Lemonade
+ORD0396,Brownie,Chicken Burger,Cola,Fries,Hot Sauce
+ORD0397,BBQ Sauce,Cola,Family Bucket,Lemonade,Mac and Cheese,Ranch,Rice,Salad
+ORD0398,BBQ Sauce,Cola,Family Bucket,Fries,Garlic Bread,Hot Sauce
+ORD0399,Cola,Fries,Spicy Sandwich
+ORD0400,BBQ Sauce,Cola,Coleslaw,Family Bucket,Garlic Bread,Hot Sauce,Rice
+ORD0401,12 Piece Bucket,BBQ Sauce,Cola,Fries,Hot Sauce,Lemonade,Mac and Cheese,Rice
+ORD0402,Fries,Rice,Water
+ORD0403,12 Piece Bucket,BBQ Sauce,Cola,Fries,Garlic Bread,Rice
+ORD0404,Cola,Fries,Hot Sauce,Zinger Burger
+ORD0405,BBQ Sauce,Cola,Fries,Tenders (5)
+ORD0406,Brownie,Cola
+ORD0407,6 Wings,Fries,Hot Sauce,Ranch
+ORD0408,Fries,Tenders (5)
+ORD0409,Chicken Burger,Cola,Fries,Hot Sauce,Tenders (5),Water
+ORD0410,Fries,Ranch,Tenders (5)
+ORD0411,Fries,Rice,Water
+ORD0412,12 Piece Bucket,Cola,Coleslaw,Garlic Bread,Hot Sauce,Lemonade,Mac and Cheese
+ORD0413,Cola,Fries,Spicy Sandwich
+ORD0414,Quarter Chicken,Rice
+ORD0415,BBQ Sauce,Cola,Coleslaw,Family Bucket,Garlic Bread,Mac and Cheese,Ranch
+ORD0416,12 Piece Bucket,BBQ Sauce,Cola,Coleslaw,Fries,Garlic Bread,Lemonade,Ranch
+ORD0417,BBQ Sauce,Chicken Sandwich,Cola,Fries
+ORD0418,Cola,Fries,Tenders (5),Water,Zinger Burger
+ORD0419,Half Chicken,Water
+ORD0420,Cola,Family Bucket,Fries,Hot Sauce,Mac and Cheese,Ranch,Rice
+ORD0421,12 Wings,Cola,Ranch
+ORD0422,Half Chicken,Rice,Salad
+ORD0423,Fries,Tenders (5),Water
+ORD0424,Brownie,Water
+ORD0425,Brownie,Cola
+ORD0426,Brownie,Lemonade
+ORD0427,Quarter Chicken,Rice,Salad
+ORD0428,6 Wings,Hot Sauce,Water
+ORD0429,Cola,Family Bucket,Fries,Hot Sauce,Lemonade,Ranch,Rice
+ORD0430,8 Piece Bucket,Fries,Hot Sauce,Lemonade,Mac and Cheese
+ORD0431,12 Wings,Coleslaw,Hot Sauce,Ranch
+ORD0432,8 Piece Bucket,Fries,Hot Sauce,Lemonade,Water
+ORD0433,12 Wings,Cola,Coleslaw,Fries,Hot Sauce
+ORD0434,BBQ Sauce,Brownie,Chicken Burger,Fries,Tenders (5)
+ORD0435,BBQ Sauce,Cola,Coleslaw,Family Bucket,Lemonade,Mac and Cheese,Ranch,Salad
+ORD0436,BBQ Sauce,Cola,Fries,Salad,Spicy Sandwich
+ORD0437,8 Piece Bucket,BBQ Sauce,Lemonade,Mac and Cheese
+ORD0438,8 Piece Bucket,Cola,Rice
+ORD0439,Fries,Hot Sauce,Spicy Sandwich,Tenders (5)
+ORD0440,BBQ Sauce,Chicken Burger,Cola,Fries
+ORD0441,BBQ Sauce,Cola,Ranch,Tenders (5),Water
+ORD0442,Garlic Bread,Half Chicken,Rice,Water
+ORD0443,8 Piece Bucket,BBQ Sauce,Cola,Garlic Bread,Mac and Cheese
+ORD0444,Half Chicken,Salad
+ORD0445,Fries,Spicy Sandwich
+ORD0446,Ranch,Tenders (5),Water
+ORD0447,6 Wings,Ranch
+ORD0448,12 Piece Bucket,BBQ Sauce,Cola,Fries,Garlic Bread,Hot Sauce,Lemonade,Rice
+ORD0449,8 Piece Bucket,BBQ Sauce,Cola,Fries,Garlic Bread
+ORD0450,6 Wings,Ranch,Water
+ORD0451,Chicken Sandwich,Fries,Hot Sauce
+ORD0452,Cola,Fries,Salad,Spicy Sandwich
+ORD0453,8 Piece Bucket,Lemonade,Mac and Cheese,Rice
+ORD0454,8 Piece Bucket,Coleslaw,Lemonade,Mac and Cheese
+ORD0455,Chicken Sandwich,Cola,Fries,Hot Sauce,Tenders (5)
+ORD0456,Chicken Burger,Cola
+ORD0457,12 Piece Bucket,Garlic Bread,Lemonade
+ORD0458,Cola,Quarter Chicken,Salad,Water
+ORD0459,Chicken Sandwich,Cola,Fries
+ORD0460,Fries,Garlic Bread,Salad
+ORD0461,Cola,Quarter Chicken
+ORD0462,8 Piece Bucket,Cola,Garlic Bread,Rice
+ORD0463,6 Wings,Cola,Fries,Hot Sauce,Ranch
+ORD0464,Fries,Hot Sauce,Zinger Burger
+ORD0465,Chicken Sandwich,Cola,Fries
+ORD0466,Chicken Burger,Cola,Fries,Hot Sauce
+ORD0467,Chicken Burger,Cola,Fries,Hot Sauce,Tenders (5),Water
+ORD0468,Cola,Quarter Chicken,Salad
+ORD0469,Brownie,Lemonade
+ORD0470,Chicken Burger,Cola
+ORD0471,Chicken Burger,Cola,Fries
+ORD0472,Cola,Fries,Spicy Sandwich
+ORD0473,Quarter Chicken,Water
+ORD0474,BBQ Sauce,Chicken Burger,Cola,Fries
+ORD0475,Brownie,Lemonade,Spicy Sandwich,Tenders (5)
+ORD0476,BBQ Sauce,Cola,Family Bucket,Fries,Garlic Bread,Hot Sauce,Lemonade,Rice
+ORD0477,Brownie,Water
+ORD0478,Cola,Fries,Ranch,Tenders (5)
+ORD0479,Chicken Sandwich,Cola,Fries,Hot Sauce
+ORD0480,BBQ Sauce,Cola,Coleslaw,Family Bucket,Mac and Cheese
+ORD0481,Cola,Tenders (5)
+ORD0482,8 Piece Bucket,BBQ Sauce,Cola,Fries,Rice
+ORD0483,Cola,Fries,Tenders (5)
+ORD0484,Brownie,Fries,Hot Sauce,Spicy Sandwich
+ORD0485,8 Piece Bucket,Cola,Garlic Bread,Rice
+ORD0486,12 Piece Bucket,Cola,Garlic Bread,Hot Sauce,Mac and Cheese
+ORD0487,Brownie,Fries,Zinger Burger
+ORD0488,Fries,Ranch,Tenders (5)
+ORD0489,12 Wings,Fries,Lemonade,Ranch
+ORD0490,Quarter Chicken,Rice
+ORD0491,Brownie,Fries,Hot Sauce,Lemonade,Spicy Sandwich
+ORD0492,Cola,Fries,Spicy Sandwich
+ORD0493,12 Wings,Fries,Hot Sauce,Ranch
+ORD0494,Cola,Coleslaw,Fries,Water
+ORD0495,12 Piece Bucket,BBQ Sauce,Cola,Garlic Bread,Mac and Cheese
+ORD0496,Cola,Fries,Tenders (5),Zinger Burger
+ORD0497,BBQ Sauce,Cola,Fries,Zinger Burger
+ORD0498,12 Piece Bucket,BBQ Sauce,Cola,Coleslaw,Fries,Garlic Bread,Hot Sauce
+ORD0499,Coleslaw,Rice
+ORD0500,12 Piece Bucket,BBQ Sauce,Cola,Coleslaw,Mac and Cheese
