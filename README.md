@@ -5,10 +5,9 @@ FP-Growth and modern rule visualisations), built on the order history of a fried
 chicken restaurant. The page mines the data in the browser: no server, no build
 step, no CDN - open `index.html` and it runs.
 
-**Submission details** (fill these in before submitting)
+**Submission**
 
-- Student name: TODO - full name as registered
-- Student ID: TODO - student ID number
+- Student name: Esmael Ahmed
 - Course: BIDM - Section 6
 
 ![Dashboard](screenshot.png)
