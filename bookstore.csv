@@ -1,0 +1,11 @@
+tid,item1,item2,item3,item4
+1,Book1,Book3,Book2,Book4
+2,Book2,Book3,Book1
+3,Book5,Book2
+4,Book2,Book3,Book4,Book5
+5,Book5,Book3
+6,Book2,Book4,Book3
+7,Book3,Book4
+8,Book2,Book1,Book4
+9,Book4,Book3
+10,Book3,Book2,Book1
